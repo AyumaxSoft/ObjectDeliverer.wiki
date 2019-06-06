@@ -17,8 +17,8 @@ In this sample, the image acquired by "SceneCapture2D" is displayed as another m
 1. Create an instance of "ObjectDeliverer" and start it.
 ![sharedmemory3](https://user-images.githubusercontent.com/8191970/59035271-e1293180-88a7-11e9-859e-488205a7080b.jpg)
 
- + Set "ProtocolS shared Memory" to "Protocol". MemorySize specifies the texture buffer size.
- +"PacketRule" has "Nodivision" (because it does not divide packets)
+- Set "ProtocolS shared Memory" to "Protocol". MemorySize specifies the texture buffer size.
+- "PacketRule" has "Nodivision" (because it does not divide packets)
 
 1. Rewrites the texture buffer at the event of fetching data from shared memory
 ![sharedmemory4](https://user-images.githubusercontent.com/8191970/59035611-9a880700-88a8-11e9-93d3-b5891920d0b3.jpg)
