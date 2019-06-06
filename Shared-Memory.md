@@ -20,5 +20,5 @@ In this sample, the image acquired by "SceneCapture2D" is displayed as another m
 - Set "ProtocolS shared Memory" to "Protocol". MemorySize specifies the texture buffer size.
 - "PacketRule" has "Nodivision" (because it does not divide packets)
 
-1. Rewrites the texture buffer at the event of fetching data from shared memory
+3. Rewrites the texture buffer at the event of fetching data from shared memory
 ![sharedmemory4](https://user-images.githubusercontent.com/8191970/59035611-9a880700-88a8-11e9-93d3-b5891920d0b3.jpg)
