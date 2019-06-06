@@ -1,3 +1,3 @@
 ObjectDeliverer Samples
 
-* Shared Meomry
+* [Shared Memory](https://github.com/ayumax/ObjectDeliverer/wiki/Shared-Memory)
