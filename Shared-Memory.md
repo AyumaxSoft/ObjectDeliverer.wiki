@@ -31,3 +31,6 @@ In this sample, the image acquired by "SceneCapture2D" is displayed as another m
 - "PacketRule" has "Nodivision" (because it does not divide packets)
 
 ![sharedmemory4](https://user-images.githubusercontent.com/8191970/59036537-73cad000-88aa-11e9-9051-d8df6d94cb15.jpg)
+
+3. Fetch the pixel buffer from "TextureRenderTarget" at "Event Tick" and write it to shared memory
+![sharedmemory4](https://user-images.githubusercontent.com/8191970/59036949-387cd100-88ab-11e9-87e7-c827c135705c.jpg)
