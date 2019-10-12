@@ -1,0 +1,1 @@
+Knowing the IP address of the sender(Ver 1.4.0 or later)
