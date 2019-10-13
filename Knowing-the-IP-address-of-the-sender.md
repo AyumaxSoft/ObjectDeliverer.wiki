@@ -1,5 +1,7 @@
 This is an extension to know the IP address of the sender.
 
+This function can be used only when Protocol is "TCP IP Server" or "UDP Socket Receiver".
+
 Works with Object Deliverer Ver 1.4.0 or later.
 
 ![GetIPAddress1](https://user-images.githubusercontent.com/8191970/66717219-6ce03b00-ee11-11e9-91fc-a831a770d8fe.png)
