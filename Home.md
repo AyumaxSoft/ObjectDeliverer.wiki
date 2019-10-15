@@ -1,3 +1,7 @@
 ObjectDeliverer Samples
 
+* [Change of communication protocol](https://github.com/ayumax/ObjectDeliverer/wiki/Change-of-communication-protocol)
+* [Change of data division rule](https://github.com/ayumax/ObjectDeliverer/wiki/Change-of-data-division-rule)
+* [Change of Serialization method](https://github.com/ayumax/ObjectDeliverer/wiki/Change-of-Serialization-method)
+* [Knowing the IP address of the sender](https://github.com/ayumax/ObjectDeliverer/wiki/Knowing-the-IP-address-of-the-sender)
 * [Shared Memory](https://github.com/ayumax/ObjectDeliverer/wiki/Shared-Memory)
