@@ -1,4 +1,3 @@
-# Change of communication protocol
 You can switch to a different communication protocol by replacing the transmission / reception protocol set in ObjectDelivererManager.
 
 ![gallery 2](https://user-images.githubusercontent.com/8191970/52522483-4d64a180-2cc9-11e9-9bda-2f9f4fc5ff65.png)
