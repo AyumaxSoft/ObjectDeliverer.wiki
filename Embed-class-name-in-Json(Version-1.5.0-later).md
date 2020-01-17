@@ -19,3 +19,5 @@ In Version 1.5.0 or later, the Json serialization format of UObject can be selec
     }
 }
 ```
+
+By including the class name in json, multiple types can be serialized and deserialized in one DeliveryBox.
