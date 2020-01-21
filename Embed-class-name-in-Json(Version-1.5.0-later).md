@@ -135,6 +135,7 @@ Serialized to the following json text(For the above image settings)
         "ValueC": "abc"
     }
 }
+```
 
 + Set the default serialization method class to `Default Object Serializer Class`
 + If you specify `ODNo Write Type Json Serializer` in Default Object Serializer Class, you must always specify` Target Class`.
