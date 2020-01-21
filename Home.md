@@ -6,4 +6,4 @@ ObjectDeliverer Samples
 * [Shared Memory](https://github.com/ayumax/ObjectDeliverer/wiki/Shared-Memory)
 * [Knowing the IP address of the sender(Version 1.4.0 or later)](https://github.com/ayumax/ObjectDeliverer/wiki/Knowing-the-IP-address-of-the-sender)
 * [How to change property name when serializing UObject with Json(Version 1.5.0 or later)](https://github.com/ayumax/ObjectDeliverer/wiki/How-to-change-property-name-when-serializing-UObject-with-Json(Version-1.5.0-or-later))
-* [Embed class name in Json(Version 1.5.0 later)](https://github.com/ayumax/ObjectDeliverer/wiki/Embed-class-name-in-Json(Version-1.5.0-later))
+* [Selection of Json serialize method in ObjectDeliveryBoxUsingJson(Version 1.5.0 later)(Version 1.5.0 later)](https://github.com/ayumax/ObjectDeliverer/wiki/Embed-class-name-in-Json(Version-1.5.0-later))
