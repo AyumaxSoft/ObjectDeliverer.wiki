@@ -33,10 +33,10 @@ I will explain in the case of serialization of the blueprint below
 
 + The class name of this blueprint is `CustomObject1`
 + Has a property named Prop2 for `Integer`
-+ Has a property named ObjProp of type `CustomPropObjA`
-+ ObjProp contains an instance of `CustomPropObjB`
-+ `CustomPropObjB` inherits from` CustomPropObjA`
-+ Has a property named ObjProp2 of type `CustomPropObjC`
++ Has a property named ObjProp of type `CustomObjA`
++ ObjProp contains an instance of `CustomObjB`
++ `CustomPropObjB` inherits from` CustomObjA`
++ Has a property named ObjProp2 of type `CustomObjC`
 
 ![ObjA](https://user-images.githubusercontent.com/8191970/72807838-94aa2f00-3c9b-11ea-9cf6-09bd326662a4.png)
 ![ObjB](https://user-images.githubusercontent.com/8191970/72807839-94aa2f00-3c9b-11ea-8d78-608dac468e23.png)
@@ -69,7 +69,7 @@ Serialized to the following json text
 
 + Class names are not saved
 + When deserializing, it is necessary to specify the target class (CustomObject1)
-+ ObjProp is restored as `CustomPropObjA` type, so ValueB implemented in` CustomPropObjB` is not restored
++ ObjProp is restored as `CustomObjA` type, so ValueB implemented in` CustomObjB` is not restored
 
 ## Include class name
 
@@ -88,7 +88,7 @@ Serialized to the following json text
         "Prop2": 1,
         "ObjProp":
         {
-            "Type": "CustomPropObjB_C_0",
+            "Type": "CustomObjB_C_0",
             "Body":
             {
                 "ValueB": 2,
@@ -97,7 +97,7 @@ Serialized to the following json text
         },
         "ObjProp2":
         {
-            "Type": "CustomPropObjC_C_0",
+            "Type": "CustomObjC_C_0",
             "Body":
             {
                 "ValueC": "abc"
@@ -108,8 +108,30 @@ Serialized to the following json text
 ```
 + Class names are saved
 + No need to specify target class (CustomObject1) when deserializing
-+ ObjProp is restored as "CustomPropObjB" type, so ValueB implemented in "CustomPropObjB" is also restored
++ ObjProp is restored as "CustomObjB" type, so ValueB implemented in "CustomObjB" is also restored
 
 ## Custom format (switch for each class)
 
-![boxCustom](https://user-images.githubusercontent.com/8191970/72620109-0162b800-3982-11ea-9207-460328dd480f.png)
+Create a Delivery Box using `Create Custom Object Delivery Box Using Json`.
+
+![image](https://user-images.githubusercontent.com/8191970/72809205-89a4ce00-3c9e-11ea-9251-1e2152eb6eb4.png)
+
+Serialized to the following json text(For the above image settings)
+
+```json
+{
+    "Prop2": 1,
+    "ObjProp":
+    {
+        "Type": "CustomObjB_C_0",
+        "Body":
+        {
+            "ValueB": 2,
+            "ValueA": 3
+        }
+    },
+    "ObjProp2":
+    {
+        "ValueC": "abc"
+    }
+}
