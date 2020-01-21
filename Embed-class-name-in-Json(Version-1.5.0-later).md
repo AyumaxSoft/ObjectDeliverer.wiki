@@ -35,7 +35,7 @@ I will explain in the case of serialization of the blueprint below
 + Has a property named Prop2 for `Integer`
 + Has a property named ObjProp of type `CustomObjA`
 + ObjProp contains an instance of `CustomObjB`
-+ `CustomPropObjB` inherits from` CustomObjA`
++ `CustomObjB` inherits from` CustomObjA`
 + Has a property named ObjProp2 of type `CustomObjC`
 
 ![ObjA](https://user-images.githubusercontent.com/8191970/72807838-94aa2f00-3c9b-11ea-9cf6-09bd326662a4.png)
@@ -135,3 +135,7 @@ Serialized to the following json text(For the above image settings)
         "ValueC": "abc"
     }
 }
+
++ Set the default serialization method class to `Default Object Serializer Class`
++ If you specify `ODNo Write Type Json Serializer` in Default Object Serializer Class, you must always specify` Target Class`.
++ Set the object class and serialization method class of the property as a pair in `Override Object Serializer classes`
