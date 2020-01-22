@@ -82,13 +82,13 @@ Serialized to the following json text
 
 ```json
 {
-    "Type": "CustomObject1_C_0",
+    "Type": "CustomObject1_C",
     "Body":
     {
         "Prop2": 1,
         "ObjProp":
         {
-            "Type": "CustomObjB_C_0",
+            "Type": "CustomObjB_C",
             "Body":
             {
                 "ValueB": 2,
@@ -97,7 +97,7 @@ Serialized to the following json text
         },
         "ObjProp2":
         {
-            "Type": "CustomObjC_C_0",
+            "Type": "CustomObjC_C",
             "Body":
             {
                 "ValueC": "abc"
@@ -123,7 +123,7 @@ Serialized to the following json text(For the above image settings)
     "Prop2": 1,
     "ObjProp":
     {
-        "Type": "CustomObjB_C_0",
+        "Type": "CustomObjB_C",
         "Body":
         {
             "ValueB": 2,
