@@ -114,7 +114,7 @@ Serialized to the following json text
 
 Create a Delivery Box using `Create Custom Object Delivery Box Using Json`.
 
-![image](https://user-images.githubusercontent.com/8191970/72809205-89a4ce00-3c9e-11ea-9251-1e2152eb6eb4.png)
+![image](https://user-images.githubusercontent.com/8191970/72898363-50846080-3d67-11ea-8dcb-6c146253b09d.png)
 
 Serialized to the following json text(For the above image settings)
 
@@ -137,6 +137,6 @@ Serialized to the following json text(For the above image settings)
 }
 ```
 
-+ Set the default serialization method class to `Default Object Serializer Class`
-+ If you specify `ODNo Write Type Json Serializer` in Default Object Serializer Class, you must always specify` Target Class`.
-+ Set the object class and serialization method class of the property as a pair in `Override Object Serializer classes`
++ Set the default serialization method type to `Default Serializer Type`
++ If you specify `No Write Type` in Default Serializer Type, you must always specify` Target Class`.
++ Set the object class and serialization method type of the property as a pair in `Object Serializer Types`
