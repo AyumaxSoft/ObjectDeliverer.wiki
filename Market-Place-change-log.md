@@ -1,6 +1,6 @@
 [10/29/2020] Version 1.6.0: (4.25)
-Fixed the situation where the size of 1024x1024byte or more cannot be received when TCP / IP communication is performed with the Data division rule set to "Header + Body".
-Dropped support for version 4.22, 4.23, 4.24
++ Fixed the situation where the size of 1024x1024byte or more cannot be received when TCP / IP communication is performed with the Data division rule set to "Header + Body".
++ Dropped support for version 4.22, 4.23, 4.24
 
 [01/22/2020] Version 1.5.0: (4.22, 4.23, 4.24)
 + Added function so that property name can be changed when serializing UObject with Json
