@@ -1,4 +1,9 @@
-[10/29/2020] Version 1.6.0: (4.25)
+[04/08/2025] Version 1.6.0(5.3, 5.4, 5.5)
++ Linux Environment Support
++ JSON Serialization Improvements
++ Unreal Engine 5.5 Compatibility
+
+[10/29/2020] Version 1.5.1: (4.25)
 + Fixed the situation where the size of 1024x1024byte or more cannot be received when TCP / IP communication is performed with the Data division rule set to "Header + Body".
 + Dropped support for version 4.22, 4.23, 4.24
 
