@@ -1,3 +1,10 @@
+Changelog
+
+[05/08/2025] Version 1.6.1(5.3, 5.4, 5.5)
+* UDP broadcast transmission is now available
+* Fixed an issue where TCPClient could not reconnect in Mac environments
+* Enhanced tests resulting in improved stability
+
 [04/08/2025] Version 1.6.0(5.3, 5.4, 5.5)
 + Linux Environment Support
 + JSON Serialization Improvements
